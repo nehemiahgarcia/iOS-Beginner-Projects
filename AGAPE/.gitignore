@@ -1,0 +1,7 @@
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+AGAPE/Utilities/APIKeys.swift
+
